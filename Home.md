@@ -10,7 +10,7 @@ One pattern used: MVP
 Because we work with the WinForms application, and for this in this project, the implementation through it is highly recommended.
 
 ## The expected principle of the program
-As a work with the program, the user is provided with the main and unified view in the form of a form under the name **Dashboard (view)**. Any user actions that cause certain events, those events that are included in the business logic, we process in **DashboardPresenter (presenter)**. DashboardPresenter, in turn, interacts with its internal collection, which we initialized with false information for example. It is important that such initialization will be for only if there is no specific file in the local folder of the program, otherwise, the data will be filled with data from the file. The data in the file is recorded and stored by binary serialization and deserialization, the collection and the user collection.
+As a work with the program, the user is provided with the main and unified view in the form of a form under the name Dashboard (view). Any user actions that cause certain events, those events that are included in the business logic, we process in DashboardPresenter (presenter). DashboardPresenter, in turn, interacts with its internal collection, which we initialized with false information for example. It is important that such initialization will be for only if there is no specific file in the local folder of the program, otherwise, the data will be filled with data from the file. The data in the file is recorded and stored by binary serialization and deserialization users collection.
 
 ## Problems
 1. Incorrect storage of the property "Name" in the user model, and as a result, it is necessary to describe a separate structure.
